@@ -1,5 +1,9 @@
 # Outbound program for a healthcare segment, run with Claude Code
 
+[![tests](https://github.com/kenethruizgtz/outbound-sanitario-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/kenethruizgtz/outbound-sanitario-demo/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.12-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 A small, end-to-end outbound program: pick the accounts worth contacting, write the first touch, refuse to send anything that makes up facts, and leave an attribution sheet to fill in as replies come back.
 
 **Segment (fictitious):** 60 multi-site dental groups in Spain. The pitch is a voice agent that answers patient calls (bookings, changes, reminders). Every company name, number and signal is invented by `datos/cuentas.py`. In a real program this table comes from the CRM and enrichment.
